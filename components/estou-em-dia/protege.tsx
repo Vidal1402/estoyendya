@@ -56,8 +56,8 @@ export function Protege() {
               </div>
             </div>
 
-            {/* Card lateral — alertas (chip) */}
-            <div className="absolute left-1/2 top-[30%] z-10 max-w-[11rem] -translate-x-1/2 rounded-xl border border-slate-100 bg-white px-2.5 py-2 text-center shadow-lg min-[480px]:left-auto min-[480px]:right-3 min-[480px]:top-[38%] min-[480px]:max-w-none min-[480px]:translate-x-0 min-[480px]:text-left sm:px-4 sm:py-2.5">
+            {/* Card lateral — alertas: no mobile fica acima da barra inferior (evita o rosto) */}
+            <div className="absolute z-10 max-w-[11rem] rounded-xl border border-slate-100 bg-white px-2.5 py-2 shadow-lg max-md:bottom-[4.75rem] max-md:left-1/2 max-md:right-auto max-md:top-auto max-md:-translate-x-1/2 max-md:text-center md:left-auto md:right-3 md:top-[38%] md:bottom-auto md:max-w-none md:translate-x-0 md:px-4 md:py-2.5 md:text-left">
               <p className="text-[10px] font-semibold uppercase tracking-wide text-slate-500">Alertas</p>
               <p className="mt-0.5 flex items-center gap-2 text-sm font-semibold text-[#0F172A]">
                 <span className="inline-flex h-6 w-6 items-center justify-center rounded-full bg-[#4ADE80] text-xs font-bold text-white">
