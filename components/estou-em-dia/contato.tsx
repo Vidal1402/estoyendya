@@ -9,7 +9,7 @@ export function Contato() {
   return (
     <section
       id="contato"
-      className="relative w-full min-w-0 max-w-[100vw] scroll-mt-24 overflow-x-clip border-t border-slate-200 bg-white pb-8 pt-20 md:scroll-mt-28 md:pb-10 md:pt-28"
+      className="relative w-full min-w-0 max-w-[100vw] scroll-mt-[calc(6rem+env(safe-area-inset-top,0px))] overflow-x-clip border-t border-slate-200 bg-white pb-[max(2rem,env(safe-area-inset-bottom,0px))] pt-16 sm:pt-20 md:scroll-mt-28 md:pb-10 md:pt-28"
     >
       <div className="mx-auto w-full min-w-0 max-w-5xl px-4 sm:px-6 lg:px-8">
         <div className="grid gap-14 lg:grid-cols-12 lg:gap-16 lg:items-start">
@@ -39,7 +39,7 @@ export function Contato() {
                 href={WA}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group flex items-center gap-4 border-b border-slate-200 bg-emerald-600 px-4 py-4 text-white transition-colors hover:bg-emerald-700 sm:px-5 sm:py-5"
+                className="group flex min-h-[56px] touch-manipulation items-center gap-4 border-b border-slate-200 bg-emerald-600 px-4 py-4 text-white transition-colors hover:bg-emerald-700 active:bg-emerald-800 sm:px-5 sm:py-5"
               >
                 <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-white/15">
                   <MessageCircle className="h-5 w-5" strokeWidth={2} aria-hidden />
@@ -56,7 +56,7 @@ export function Contato() {
 
               <a
                 href={TEL}
-                className="group flex items-center gap-4 border-b border-slate-200 px-4 py-4 transition-colors hover:bg-slate-50 sm:px-5 sm:py-4"
+                className="group flex min-h-[52px] touch-manipulation items-center gap-4 border-b border-slate-200 px-4 py-4 transition-colors hover:bg-slate-50 active:bg-slate-100 sm:px-5 sm:py-4"
               >
                 <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg border border-slate-200 bg-slate-50 text-slate-700">
                   <Phone className="h-5 w-5" strokeWidth={2} aria-hidden />
@@ -75,7 +75,7 @@ export function Contato() {
                 href="https://instagram.com/estou.em.dia"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group flex items-center gap-4 px-4 py-4 transition-colors hover:bg-slate-50 sm:px-5 sm:py-4"
+                className="group flex min-h-[52px] touch-manipulation items-center gap-4 px-4 py-4 transition-colors hover:bg-slate-50 active:bg-slate-100 sm:px-5 sm:py-4"
               >
                 <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg border border-slate-200 bg-slate-50 text-slate-700">
                   <Instagram className="h-5 w-5" strokeWidth={2} aria-hidden />

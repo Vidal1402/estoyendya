@@ -1,7 +1,14 @@
-import type { Metadata } from 'next'
+import type { Metadata, Viewport } from 'next'
 import { Analytics } from '@vercel/analytics/next'
 import { BRAND_LOGO_URL } from '@/components/estou-em-dia/brand-logo'
 import './globals.css'
+
+export const viewport: Viewport = {
+  width: 'device-width',
+  initialScale: 1,
+  viewportFit: 'cover',
+  themeColor: '#0F172A',
+}
 
 export const metadata: Metadata = {
   title: 'Estou em Dia | Limpe seu Nome e Aumente seu Score',

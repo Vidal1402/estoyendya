@@ -41,7 +41,7 @@ export function SectionHeading({
       </p>
       <h2
         className={cn(
-          "text-balance text-3xl font-bold leading-[1.12] tracking-tight text-[#0F172A] sm:text-4xl md:text-[2.65rem] md:leading-[1.1]",
+          "text-balance text-[1.65rem] font-bold leading-[1.14] tracking-tight text-[#0F172A] min-[380px]:text-[1.85rem] sm:text-3xl md:text-4xl lg:text-[2.65rem] md:leading-[1.1]",
           variant === "dark" && "text-white",
           variant === "blue" && "text-white",
         )}

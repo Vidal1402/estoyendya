@@ -22,7 +22,7 @@ export function Footer() {
                 <Link
                   key={href}
                   href={href}
-                  className="text-sm text-white/55 transition-colors hover:text-white"
+                  className="block min-h-[44px] py-2.5 text-sm leading-snug text-white/55 transition-colors [-webkit-tap-highlight-color:transparent] hover:text-white sm:min-h-0 sm:py-0"
                 >
                   {label}
                 </Link>

@@ -43,7 +43,7 @@ export function Protege() {
           {/* Coluna direita — imagem + cards flutuantes (estilo benefícios) */}
           <div className="relative mx-auto w-full max-w-md min-w-0 md:order-2 md:mx-0 md:max-w-none md:-mx-2 lg:mx-0">
             {/* Card superior — “proteção ativa” (similar ao score dos benefícios) */}
-            <div className="absolute left-3 top-3 z-10 max-w-[min(100%,220px)] rounded-xl bg-white p-3 shadow-lg sm:left-4 sm:top-4 sm:max-w-none sm:p-4">
+            <div className="absolute left-2 top-2 z-10 max-w-[min(100%,14rem)] rounded-lg bg-white p-2.5 shadow-lg sm:left-4 sm:top-4 sm:max-w-none sm:rounded-xl sm:p-4">
               <div className="flex items-center gap-3">
                 <div className="relative flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-emerald-50 ring-2 ring-emerald-100">
                   <ShieldCheck className="h-7 w-7 text-emerald-600" strokeWidth={2} aria-hidden />
@@ -57,7 +57,7 @@ export function Protege() {
             </div>
 
             {/* Card lateral — alertas (chip) */}
-            <div className="absolute right-2 top-[34%] z-10 rounded-xl border border-slate-100 bg-white px-2.5 py-2 shadow-lg sm:right-3 sm:top-[38%] sm:px-4 sm:py-2.5">
+            <div className="absolute left-1/2 top-[30%] z-10 max-w-[11rem] -translate-x-1/2 rounded-xl border border-slate-100 bg-white px-2.5 py-2 text-center shadow-lg min-[480px]:left-auto min-[480px]:right-3 min-[480px]:top-[38%] min-[480px]:max-w-none min-[480px]:translate-x-0 min-[480px]:text-left sm:px-4 sm:py-2.5">
               <p className="text-[10px] font-semibold uppercase tracking-wide text-slate-500">Alertas</p>
               <p className="mt-0.5 flex items-center gap-2 text-sm font-semibold text-[#0F172A]">
                 <span className="inline-flex h-6 w-6 items-center justify-center rounded-full bg-[#4ADE80] text-xs font-bold text-white">
@@ -79,9 +79,9 @@ export function Protege() {
             </div>
 
             {/* Barra inferior — estilo notificação dos benefícios */}
-            <div className="absolute bottom-3 left-3 right-3 z-10 flex min-w-0 items-center gap-2 rounded-full bg-white px-3 py-2.5 shadow-lg sm:bottom-4 sm:left-4 sm:right-4 sm:gap-3 sm:px-4 sm:py-3">
-              <Bell className="h-5 w-5 shrink-0 text-[#2563EB]" aria-hidden />
-              <span className="min-w-0 text-left text-xs font-medium text-[#0F172A] sm:text-sm">
+            <div className="absolute bottom-3 left-3 right-3 z-10 flex min-w-0 items-center gap-1.5 rounded-full bg-white px-2.5 py-2 shadow-lg sm:bottom-4 sm:left-4 sm:right-4 sm:gap-3 sm:px-4 sm:py-3">
+              <Bell className="h-4 w-4 shrink-0 text-[#2563EB] sm:h-5 sm:w-5" aria-hidden />
+              <span className="min-w-0 flex-1 text-left text-[11px] font-medium leading-tight text-[#0F172A] sm:text-sm">
                 Cadastros monitorados — avisamos se algo mudar
               </span>
               <span className="ml-auto flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#4ADE80] text-[10px] font-bold text-white">

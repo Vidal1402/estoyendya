@@ -1,9 +1,11 @@
 /** Classes compartilhadas — seções após o hero/benefícios */
-const sectionBase =
-  "w-full min-w-0 max-w-[100vw] overflow-x-clip scroll-mt-24 border-t border-white/[0.06] px-4 py-20 md:scroll-mt-28 md:px-6 md:py-24 lg:py-28"
+/** scroll-mt alinhado com header fixo + safe-area (mobile) */
+const scrollPad =
+  "scroll-mt-[calc(6rem+env(safe-area-inset-top,0px))] md:scroll-mt-28"
 
-const sectionBaseLight =
-  "w-full min-w-0 max-w-[100vw] overflow-x-clip scroll-mt-24 border-t border-slate-200 bg-white px-4 py-20 md:scroll-mt-28 md:px-6 md:py-24 lg:py-28"
+const sectionBase = `w-full min-w-0 max-w-[100vw] overflow-x-clip ${scrollPad} border-t border-white/[0.06] px-4 py-16 sm:py-20 md:px-6 md:py-24 lg:py-28`
+
+const sectionBaseLight = `w-full min-w-0 max-w-[100vw] overflow-x-clip ${scrollPad} border-t border-slate-200 bg-white px-4 py-16 sm:py-20 md:px-6 md:py-24 lg:py-28`
 
 export const sectionDark = `${sectionBase} bg-[#0F172A]`
 

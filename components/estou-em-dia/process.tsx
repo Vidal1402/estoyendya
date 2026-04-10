@@ -32,7 +32,7 @@ export function Process() {
   return (
     <section
       id="processo"
-      className="relative scroll-mt-24 overflow-x-clip border-t border-white/15 bg-[#1a46e3] px-4 py-20 md:scroll-mt-28 md:px-6 md:py-24 lg:py-28"
+      className="relative scroll-mt-[calc(6rem+env(safe-area-inset-top,0px))] overflow-x-clip border-t border-white/15 bg-[#1a46e3] px-4 py-16 sm:py-20 md:scroll-mt-28 md:px-6 md:py-24 lg:py-28"
     >
       <div className={cn(containerWide, "relative z-10")}>
         <SectionHeading
